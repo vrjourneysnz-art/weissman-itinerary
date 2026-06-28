@@ -1,0 +1,126 @@
+Date	Location	Service Category	Service Name	geni.us Link	Booked?	Supplier / Notes
+Tue 5 Jan	Auckland	✈️ Flight	Arrive Auckland International Airport – private transfer to inner-city hotel	No		Self-arranged
+Tue 5 Jan	Auckland	🚖 Airport Transfer	Airport → Auckland	https://geni.us/AirportTransfers		
+Tue 5 Jan	Auckland	✨ Special Activity	Aucky Walky – Guided City Walking Tour	https://geni.us/AuckyWalky		
+Tue 5 Jan	Auckland	✨ Special Activity	Sky Tower – Observation Deck & SkyWalk	https://geni.us/AucklandHopOnCoach		
+Tue 5 Jan	Auckland	✨ Special Activity	Auckland War Memorial Museum	https://geni.us/AucklandMuseum		
+Tue 5 Jan	Auckland	✨ Special Activity	Auckland Art Gallery Toi o Tāmaki	https://geni.us/AKLArtGallery		
+Tue 5 Jan	Auckland	✨ Special Activity	Auckland Whale & Dolphin Safari (Hauraki Gulf)	https://geni.us/AucklandWhaleDolphin		
+Tue 5 Jan	Auckland	🏡 Accommodation (3★)	Adina Citylife Auckland	https://geni.us/AdinaAuckland		
+Tue 5 Jan	Auckland	🏡 Accommodation (4★)	Novotel Auckland Airport	https://geni.us/NovotelAKLAirport		
+Tue 5 Jan	Auckland	🏡 Accommodation (5★)	Park Hyatt Auckland	https://geni.us/ParkHyattAuckland		
+Wed 6 Jan	Auckland → Rotorua	🚗 Rental Car	Self-drive Auckland → Rotorua via Waitomo Caves	https://geni.us/RentalCarOptions		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Waitomo Ruakuri Cave Tour	https://geni.us/RuakuriCaveTour		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Waitomo Black Labyrinth Black-Water Rafting	https://geni.us/BlackLabyrinth		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Hobbiton Movie Set Tour	https://geni.us/HobbitonTour		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Te Puia – Geothermal Valley & Guided Walk	https://geni.us/TePuiaTour		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Wai-O-Tapu Thermal Wonderland	https://geni.us/Waiotapu		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Mitai Māori Village – Concert & Hangi	https://geni.us/MitaiHangi		
+Wed 6 Jan	Auckland → Rotorua	✨ Special Activity	Redwoods Treewalk – Whakarewarewa Forest	https://geni.us/RotoruaRedwoods		
+Wed 6 Jan	Auckland → Rotorua	🏡 Accommodation (3★)	Aura Accommodation Rotorua	https://geni.us/AuraRotorua		
+Wed 6 Jan	Auckland → Rotorua	🏡 Accommodation (4★)	Puna PurePod	https://geni.us/PunaPodRotorua		
+Wed 6 Jan	Auckland → Rotorua	🏡 Accommodation (5★)	On the Point Lakeside Lodge	https://geni.us/OnThePointRotorua		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Waimangu Volcanic Valley	https://geni.us/WaimanguValley		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Canopy Tours – Native Forest Zipline	https://geni.us/RotoruaCanopyTours		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Wai Ariki Hot Springs & Spa	https://geni.us/WaiArikiSpa		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Huka Falls Jet (Taupo)	https://geni.us/HukaFallsJet		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Orakei Korako Geothermal Park	https://geni.us/OrakeiKorako		
+Thu 7 Jan	Rotorua & Lake Taupo	✨ Special Activity	Kaituna River White-Water Rafting	https://geni.us/KaitunaRafting		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	🚗 Rental Car	Self-drive Rotorua → Hahei via Tauranga & the Bay of Plenty	https://geni.us/RentalCarOptions		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	✨ Special Activity	Cathedral Cove & Coast Scenic Cruise	https://geni.us/CathedralCoast		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	✨ Special Activity	Cathedral Cove Kayaking	https://geni.us/CathedralCoveKayak		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	✨ Special Activity	Cathedral Cove Snorkel Tour	https://geni.us/CathedralSnorkel		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	✨ Special Activity	Cathedral Cove Sailing	https://geni.us/SailCathedral		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	✨ Special Activity	Coromandel Zipline Tour	https://geni.us/CoromandelZipline		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	🏡 Accommodation (3★)	The Church Accommodation, Hahei	https://geni.us/TheChurchHahei		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	🏡 Accommodation (4★)	970 Lonely Bay Lodge	https://geni.us/970LonelyBay		
+Fri 8 Jan	Rotorua → Hahei / Coromandel	🏡 Accommodation (5★)	Mercury Ridge Lodge	https://geni.us/MercuryRidgeLodge		
+Sat 9 Jan	Hahei / Coromandel	✨ Special Activity	Cathedral Cove Kayaking – Sea Cave Tour	https://geni.us/CathedralCoveKayak		
+Sat 9 Jan	Hahei / Coromandel	✨ Special Activity	Cathedral Cove Snorkel Tour	https://geni.us/CathedralSnorkel		
+Sat 9 Jan	Hahei / Coromandel	✨ Special Activity	Cathedral Cove & Coast Cruise	https://geni.us/CathedralCoast		
+Sun 10 Jan	Coromandel → Dunedin	✈️ Flight	Drop rental car at Auckland Airport · fly to Dunedin · collect South Island rental car	No		Self-arranged
+Sun 10 Jan	Coromandel → Dunedin	🚖 Airport Transfer	Airport → Coromandel → Dunedin	https://geni.us/AirportTransfers		
+Sun 10 Jan	Coromandel → Dunedin	🚗 Rental Car	Self-drive Hahei → Auckland Airport (car drop) · flight AKL → DUD	https://geni.us/RentalCarOptions		
+Sun 10 Jan	Coromandel → Dunedin	✨ Special Activity	Otago Peninsula Wildlife Tour (albatross & penguins)	https://geni.us/DunedinWildlife		
+Sun 10 Jan	Coromandel → Dunedin	✨ Special Activity	Larnach Castle & City Highlights Tour	https://geni.us/DunedinCityLarnach		
+Sun 10 Jan	Coromandel → Dunedin	✨ Special Activity	Speight's Brewery Heritage Tour	https://geni.us/SpeightsBrewery		
+Sun 10 Jan	Coromandel → Dunedin	✨ Special Activity	Dunedin Artisan Food Tour (3 hrs)	https://geni.us/ArtisanDunedin		
+Sun 10 Jan	Coromandel → Dunedin	✨ Special Activity	Olveston Historic House Tour	https://geni.us/OlvestonHouse		
+Sun 10 Jan	Coromandel → Dunedin	🏡 Accommodation (3★)	Dunedin Palms Motel	https://geni.us/DunedinPalmMotel		
+Sun 10 Jan	Coromandel → Dunedin	🏡 Accommodation (4★)	Distinction Dunedin Hotel	https://geni.us/DistinctionDunedin		
+Sun 10 Jan	Coromandel → Dunedin	🏡 Accommodation (5★)	Camp Estate (Larnach Castle)	https://geni.us/CampEstateDunedin		
+Mon 11 Jan	Dunedin & Otago Peninsula	✨ Special Activity	Otago Peninsula Wildlife Tour	https://geni.us/DunedinWildlife		
+Mon 11 Jan	Dunedin & Otago Peninsula	✨ Special Activity	Private Dunedin Day Tour	https://geni.us/PrivateDunedin		
+Mon 11 Jan	Dunedin & Otago Peninsula	✨ Special Activity	Larnach Castle Self-Guided Visit	https://geni.us/DunedinCityLarnach		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	🚗 Rental Car	Self-drive Dunedin → Te Anau via Invercargill & Riverton (Southern Scenic Route). A long scenic day – start early.	https://geni.us/RentalCarOptions		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	✨ Special Activity	Milford Sound Small-Group Cruise & Walk – Trips & Tramps	https://geni.us/TripsTrampsMilford		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	✨ Special Activity	Te Anau Glowworm Caves Tour	https://geni.us/TeAnauCaves		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	✨ Special Activity	Routeburn / Key Summit Guided Walk	https://geni.us/RouteburnKeyWalk		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	✨ Special Activity	Doubtful Sound Wilderness Day Cruise – RealNZ	https://geni.us/DoubtfulDayTour		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	✨ Special Activity	Fiordland Historic Cruise	https://geni.us/FiordlandCruise		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	🏡 Accommodation (3★)	Annies on Milford	https://geni.us/AnniesTeAnau		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	🏡 Accommodation (4★)	Dusky Ridges	https://geni.us/DuskyRidges		
+Tue 12 Jan	Dunedin → Te Anau (Fiordland)	🏡 Accommodation (5★)	Fiordland Lodge	https://geni.us/FiordlandLodge		
+Wed 13 Jan	Fiordland – Milford Sound	✨ Special Activity	Milford Sound Cruise & Walk – Trips & Tramps	https://geni.us/TripsTrampsMilford		
+Wed 13 Jan	Fiordland – Milford Sound	✨ Special Activity	Milford Track Guided Day Walk & Cruise	https://geni.us/TripsTrampsMilfordWalk		
+Wed 13 Jan	Fiordland – Milford Sound	✨ Special Activity	Fiordland Helicopters Scenic Flight	https://geni.us/FiordlandHelicopters		
+Wed 13 Jan	Fiordland – Milford Sound	✨ Special Activity	Doubtful Sound Overnight Cruise – RealNZ	https://geni.us/DoubtfulOvernight		
+Thu 14 Jan	Te Anau → Wanaka	🚗 Rental Car	Self-drive Te Anau → Wanaka via Queenstown	https://geni.us/RentalCarOptions		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Wanaka Water Taxi – Mou Waho Island Cruise	https://geni.us/WanakaMouWaho		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Wanaka Wine Tour (Central Otago)	https://geni.us/WanakaWineTour		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Wanaka River Journeys Safari	https://geni.us/WanakaRiverSafari		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Puzzling World	https://geni.us/WanakaPuzzle		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Wanaka Hot Air Ballooning	https://geni.us/WanakaBallooning		
+Thu 14 Jan	Te Anau → Wanaka	✨ Special Activity	Queenstown Skyline Gondola (en route)	https://geni.us/QTBiking		
+Thu 14 Jan	Te Anau → Wanaka	🏡 Accommodation (3★)	Te Wanaka Lodge	https://geni.us/TeWanakaBB		
+Thu 14 Jan	Te Anau → Wanaka	🏡 Accommodation (4★)	Edgewater Resort	https://geni.us/EdgewaterWanaka		
+Thu 14 Jan	Te Anau → Wanaka	🏡 Accommodation (5★)	Edgewater Resort – Lakeside Suites	https://geni.us/EdgewaterWanaka		
+Fri 15 Jan	Wanaka & Central Otago	✨ Special Activity	Wanaka Wine Tour – Central Otago Cellar Doors	https://geni.us/WanakaWineTour		
+Fri 15 Jan	Wanaka & Central Otago	✨ Special Activity	Lake Dunstan Cycle Trail (Cromwell)	https://geni.us/DunstanBiking		
+Fri 15 Jan	Wanaka & Central Otago	✨ Special Activity	Wanaka Water Taxi – Mou Waho	https://geni.us/WanakaMouWaho		
+Fri 15 Jan	Wanaka & Central Otago	✨ Special Activity	Wanaka Pack Rafting	https://geni.us/WanakaPackRafting		
+Sat 16 Jan	Wanaka → Franz Josef	🚗 Rental Car	Self-drive Wanaka → Franz Josef via Haast Pass. A long, spectacular day – start early and savour the stops.	https://geni.us/RentalCarOptions		
+Sat 16 Jan	Wanaka → Franz Josef	✨ Special Activity	Franz Josef Glacier Guided Walk	https://geni.us/FranzGlacierWalk		
+Sat 16 Jan	Wanaka → Franz Josef	✨ Special Activity	Franz Josef Heli-Hike	https://geni.us/FranzHeliHiking		
+Sat 16 Jan	Wanaka → Franz Josef	✨ Special Activity	Franz Josef Wilderness Tours	https://geni.us/FranzWildernessTours		
+Sat 16 Jan	Wanaka → Franz Josef	✨ Special Activity	Glacier Hot Pools	https://geni.us/FranzHotPools		
+Sat 16 Jan	Wanaka → Franz Josef	✨ Special Activity	West Coast Wildlife Centre / Kiwi House	https://geni.us/KiwiHouseFranz		
+Sat 16 Jan	Wanaka → Franz Josef	🏡 Accommodation (3★)	Rainforest Retreat	https://geni.us/RainforestFranz		
+Sat 16 Jan	Wanaka → Franz Josef	🏡 Accommodation (4★)	Te Waonui Forest Retreat	https://geni.us/TeWaonuiFranz		
+Sat 16 Jan	Wanaka → Franz Josef	🏡 Accommodation (5★)	Te Waonui Forest Retreat	https://geni.us/TeWaonuiFranz		
+Sun 17 Jan	Franz Josef → Punakaiki	🚗 Rental Car	Self-drive Franz Josef → Punakaiki via Hokitika	https://geni.us/RentalCarOptions		
+Sun 17 Jan	Franz Josef → Punakaiki	✨ Special Activity	Hokitika Gorge Walk & Swing Bridge	https://geni.us/HokitikaHotels		⚠ Link missing — add manually
+Sun 17 Jan	Franz Josef → Punakaiki	✨ Special Activity	West Coast Treetop Walk	https://geni.us/TreeTopWalk		
+Sun 17 Jan	Franz Josef → Punakaiki	✨ Special Activity	Hokitika Kiwi Bird House	https://geni.us/HokitikaKiwiBirdHouse		
+Sun 17 Jan	Franz Josef → Punakaiki	✨ Special Activity	Underworld Rafting – Charleston Caves	https://geni.us/CharlestonCaves		
+Sun 17 Jan	Franz Josef → Punakaiki	🏡 Accommodation (3★)	Punakaiki Beachfront Motel	https://geni.us/PunaBeachMotel		
+Sun 17 Jan	Franz Josef → Punakaiki	🏡 Accommodation (4★)	Breakers Boutique B&B	https://geni.us/BreakersWC		
+Sun 17 Jan	Franz Josef → Punakaiki	🏡 Accommodation (5★)	Breakers Boutique B&B	https://geni.us/BreakersWC		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	🚗 Rental Car	Self-drive Punakaiki → Nelson via Buller Gorge	https://geni.us/RentalCarOptions		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	✨ Special Activity	Abel Tasman Sail & Walk Day Trip	https://geni.us/AbelTasmanSailWalk		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	✨ Special Activity	Abel Tasman Sea Shuttle – Cruise & Walk	https://geni.us/AbelTasmanWalkCruise		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	✨ Special Activity	Abel Tasman Kayaking – Two Gods	https://geni.us/KayakTwoGods		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	✨ Special Activity	Great Taste Trail Cycle – Nelson to Mapua	https://geni.us/GreatTasteNelsonMapua		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	✨ Special Activity	Farewell Spit Eco Tour	https://geni.us/FarewellSpit		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	🏡 Accommodation (3★)	Tasman Village Cottage	https://geni.us/TasmanCottage		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	🏡 Accommodation (4★)	Kina Beach Cottages	https://geni.us/KinaBeachCottages		
+Mon 18 Jan	Punakaiki → Nelson / Tasman	🏡 Accommodation (5★)	Pihopa Lodge	https://geni.us/PihopaNelson		
+Tue 19 Jan	Nelson / Tasman – Abel Tasman	✨ Special Activity	Abel Tasman Sea Shuttle – Cruise & Walk	https://geni.us/AbelTasmanWalkCruise		
+Tue 19 Jan	Nelson / Tasman – Abel Tasman	✨ Special Activity	Abel Tasman Kayaking – R&R Kayaks	https://geni.us/RRKayaks		
+Tue 19 Jan	Nelson / Tasman – Abel Tasman	✨ Special Activity	Great Taste Trail Cycle – Nelson to Mapua	https://geni.us/GreatTasteNelsonMapua		
+Tue 19 Jan	Nelson / Tasman – Abel Tasman	✨ Special Activity	Cable Bay Adventure Park	https://geni.us/CableBayAdventures		
+Wed 20 Jan	Nelson → Auckland → Home	✈️ Flight	Drop rental car at Nelson Airport · fly Nelson → Auckland · connect to international flight home	No		Self-arranged
+Wed 20 Jan	Nelson → Auckland → Home	🚖 Airport Transfer	Airport → Nelson → Auckland → Home	https://geni.us/AirportTransfers		
+Wed 20 Jan	Nelson → Auckland → Home	🚗 Rental Car	Self-drive to Nelson Airport (car drop) · flight NSN → AKL · international connection	https://geni.us/RentalCarOptions		
+Wed 20 Jan	Nelson → Auckland → Home	✈️ Flight	International Departure	No		Self-arranged
+Wed 20 Jan	Nelson → Auckland → Home	🚖 Airport Transfer	Nelson → Auckland → Home → Airport	https://geni.us/AirportTransfers		
+		🚗 Rental Cars – New Zealand (main)	GO Rentals	https://geni.us/GORentals		
+		🚗 Rental Cars – alternative options	Discover Cars	https://geni.us/RentalCarOptions		
+		🚖 Airport Transfers	Airport Transfers NZ	https://geni.us/AirportTransfers		
+		✈️ Domestic Flights (AKL–DUD, NSN–AKL)	Air New Zealand / Jetstar	No		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	NZ Trip Planning & Setup	https://geni.us/NZTripSetup		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	Sample NZ Itineraries	https://geni.us/NZTravelPlans		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	NZ Road Trips & Scenic Drives	https://geni.us/NZRoadTrips		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	Visit Places in NZ	https://geni.us/NZVisitPlaces		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	Best Things To Do in NZ	https://geni.us/NZMustDo		
+Wed 20 Jan	Nelson → Auckland → Home	🎥 YouTube	Virtual Journeys YouTube	https://www.youtube.com/@virtualjourneysnz		

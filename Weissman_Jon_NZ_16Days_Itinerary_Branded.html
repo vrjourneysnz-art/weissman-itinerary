@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Journeys – New Zealand Itinerary – Weissman &amp; Lawrenz-Smith</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,500;0,700;1,200&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark-blue:#0B4A7A; --teal:#5EC7D0; --yellow:#E2E22D;
+  --white:#FFFFFF; --off-white:#F5F8FB; --mid-grey:#E8EEF4;
+  --text-dark:#0D1F2D; --text-mid:#4A6070; --text-light:#8099AD;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:'Poppins',-apple-system,sans-serif; color:var(--text-dark); background:var(--off-white); line-height:1.5; font-size:13.5px;}
+.wrap{max-width:1080px; margin:0 auto; background:var(--white); box-shadow:0 2px 30px rgba(11,74,122,.08);}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#0B4A7A 0%,#0d5a93 60%,#117a9e 100%); color:#fff; padding:42px 48px 38px; position:relative; overflow:hidden;}
+.hero:before{content:""; position:absolute; right:-60px; top:-60px; width:280px; height:280px; border-radius:50%; background:rgba(94,199,208,.18);}
+.hero-eyebrow{color:var(--yellow); font-weight:700; font-size:12px; letter-spacing:.18em; text-transform:uppercase; margin-bottom:14px;}
+.hero-name{font-size:34px; font-weight:700; line-height:1.15; position:relative; z-index:1;}
+.hero-name .hl{color:var(--yellow);}
+.hero-dest{font-style:italic; font-weight:200; font-size:19px; margin-top:6px; color:#d6ecf5;}
+.hero-flex{display:flex; justify-content:space-between; align-items:flex-end; gap:30px; flex-wrap:wrap;}
+.hero-pills{margin-top:20px; display:flex; gap:10px; flex-wrap:wrap;}
+.hero-pill{background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.25); border-radius:30px; padding:6px 15px; font-size:12px; font-weight:500;}
+.hero-stats{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.22); border-radius:14px; padding:18px 22px; min-width:215px; position:relative; z-index:1;}
+.hero-stat{display:flex; justify-content:space-between; gap:18px; padding:5px 0; font-size:12.5px; border-bottom:1px solid rgba(255,255,255,.12);}
+.hero-stat:last-child{border-bottom:none;}
+.hero-stat .k{color:#bfe2f0;} .hero-stat .v{font-weight:600; text-align:right;}
+
+/* BRAND STRIP */
+.brand-strip{background:var(--yellow); padding:11px 48px; display:flex; align-items:center; justify-content:space-between;}
+.brand-strip .logo{font-weight:700; letter-spacing:.14em; color:var(--dark-blue); font-size:15px;}
+.brand-strip .tag{color:var(--dark-blue); font-size:11.5px; font-weight:500; letter-spacing:.04em;}
+
+/* SECTION HEADERS */
+.sec{padding:30px 48px 4px;}
+.sec-title{font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--dark-blue); margin-bottom:4px;}
+.sec-rule{height:3px; width:54px; background:var(--teal); border-radius:3px; margin-bottom:16px;}
+
+/* SEASONAL */
+.season{margin:0 48px 6px; background:var(--off-white); border-left:4px solid var(--teal); border-radius:8px; padding:16px 20px; font-size:12.8px; color:var(--text-mid);}
+.season strong{color:var(--dark-blue);}
+
+/* SNAPSHOT TABLE */
+.snap-wrap{padding:6px 48px 8px; overflow-x:auto;}
+.snap-table{width:100%; border-collapse:collapse; font-size:12px; border-radius:10px; overflow:hidden; box-shadow:0 1px 8px rgba(11,74,122,.07);}
+.snap-table th{background:var(--dark-blue); color:var(--yellow); text-align:left; padding:11px 12px; font-weight:600; font-size:11px; letter-spacing:.04em; text-transform:uppercase;}
+.snap-table td{padding:10px 12px; border-bottom:1px solid var(--mid-grey); vertical-align:top;}
+.snap-table tr:nth-child(even) td{background:var(--off-white);}
+.snap-date{font-weight:600; color:var(--dark-blue); white-space:nowrap;}
+.snap-flag{display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px;}
+.snap-flag.nz{background:var(--teal);}
+.snap-loc-name{font-weight:600;}
+.snap-nights small{display:block; font-size:9px; color:var(--text-light); font-weight:400;}
+.snap-nights{text-align:center; font-weight:700; color:var(--dark-blue);}
+.snap-highlight{color:var(--text-mid);}
+.snap-drive{color:var(--text-mid); font-size:11.3px;}
+.snap-map a{color:var(--teal); font-weight:600; text-decoration:none; white-space:nowrap;}
+
+/* REGION DIVIDER */
+.region-divider{padding:26px 48px 4px; display:flex; align-items:center; gap:14px;}
+.region-pill{background:var(--dark-blue); color:var(--yellow); padding:7px 18px; border-radius:30px; font-weight:700; font-size:12px; letter-spacing:.06em; text-transform:uppercase;}
+.region-divider:after{content:""; flex:1; height:2px; background:var(--mid-grey);}
+
+/* DAY CARDS */
+.days-wrap{padding:6px 48px 30px;}
+.day-card{display:flex; background:var(--white); border:1px solid var(--mid-grey); border-radius:14px; overflow:hidden; margin-top:18px; box-shadow:0 1px 10px rgba(11,74,122,.05);}
+.card-accent{width:7px; flex-shrink:0;}
+.card-accent.nz{background:linear-gradient(var(--teal),#3fa9b3);}
+.card-accent.transit{background:linear-gradient(var(--yellow),#c9c916);}
+.card-body{flex:1; min-width:0;}
+.card-hdr{display:flex; justify-content:space-between; align-items:flex-start; gap:14px; padding:16px 22px 12px; background:linear-gradient(180deg,var(--off-white),#fff); border-bottom:1px solid var(--mid-grey);}
+.card-dayline{font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--teal);}
+.card-nights{color:var(--text-light); margin-left:8px; text-transform:none; letter-spacing:0; font-weight:500;}
+.card-location{font-size:19px; font-weight:700; color:var(--dark-blue); margin-top:3px;}
+.card-hdr-right{display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;}
+.badge{font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap;}
+.badge.drive{background:#fff6c9; color:#8a7400;}
+.badge.fly{background:#dcf0f5; color:#0b6478;}
+.badge.walk{background:#e4f3e0; color:#41702f;}
+.badge.flag-nz{background:var(--mid-grey); color:var(--dark-blue);}
+.card-inner{padding:16px 22px 4px;}
+.card-arrival{background:#eaf6f8; border:1px dashed var(--teal); color:#0b6478; font-weight:500; font-size:12px; border-radius:8px; padding:8px 12px; margin-bottom:12px;}
+.card-intro{font-size:13px; color:var(--text-mid); line-height:1.6; margin-bottom:12px;}
+.drive-sights{background:var(--off-white); border-radius:8px; padding:10px 14px; margin-bottom:14px;}
+.drive-sights .ds-title{font-size:10.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--dark-blue); margin-bottom:5px;}
+.drive-sights ul{list-style:none; font-size:12px; color:var(--text-mid);}
+.drive-sights li{padding:2px 0 2px 16px; position:relative;}
+.drive-sights li:before{content:"\1F4CD"; position:absolute; left:0; font-size:10px;}
+.drive-sights strong{color:var(--text-dark);}
+
+.card-grid{column-count:2; column-gap:26px;}
+@media(max-width:720px){.card-grid{column-count:1;}}
+.cg-block{break-inside:avoid; margin-bottom:16px;}
+.cg-title{font-size:11px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; margin-bottom:8px; padding-bottom:4px; border-bottom:2px solid var(--mid-grey);}
+.cg-title.nz{color:var(--dark-blue);}
+.cg-item{margin-bottom:9px;}
+.cg-item.compact{margin-bottom:3px;}
+.cg-item-name{font-size:12.3px; font-weight:500; color:var(--text-dark);}
+.cg-item-icon{margin-right:6px;}
+.cg-item-sub{font-size:10.8px; color:var(--text-light); margin-top:1px; line-height:1.35;}
+.cg-item.compact .cg-item-sub{margin-top:0; line-height:1.3; font-size:10.5px;}
+.cg-link{font-size:10.8px; color:var(--teal); text-decoration:none; font-weight:600; word-break:break-all;}
+.cg-link:hover{text-decoration:underline;}
+.cg-missing{font-size:10.5px; color:#b06a00; font-style:italic;}
+.cg-item-sub a{color:var(--teal); text-decoration:none;}
+.accom-item{margin-bottom:10px;}
+.accom-item.all{padding-top:6px; border-top:1px dotted var(--mid-grey);}
+.accom-star{display:inline-block; background:var(--dark-blue); color:var(--yellow); font-size:10px; font-weight:700; padding:2px 7px; border-radius:6px; margin-right:7px;}
+.accom-name{font-weight:500; font-size:12.3px;}
+
+/* CARD FOOTER */
+.card-footer{padding:12px 22px 16px; border-top:1px solid var(--mid-grey); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; background:var(--off-white);}
+.card-footer-route{font-size:11.6px; color:var(--text-mid); flex:1; min-width:200px;}
+.card-footer-route em{color:var(--text-light); font-style:italic;}
+.map-btn{background:var(--dark-blue); color:var(--yellow); text-decoration:none; font-size:11px; font-weight:600; padding:7px 14px; border-radius:20px; white-space:nowrap;}
+.no-drive{font-size:11.6px; color:var(--text-light); font-style:italic;}
+
+/* FOOTER */
+.footer{background:var(--dark-blue); color:#cfe6f2; padding:34px 48px 26px;}
+.footer-grid{display:grid; grid-template-columns:1fr 1.2fr 1fr; gap:34px;}
+@media(max-width:720px){.footer-grid{grid-template-columns:1fr;}}
+.footer-col-title{color:var(--yellow); font-weight:700; font-size:12px; letter-spacing:.06em; text-transform:uppercase; margin-bottom:11px;}
+.footer-col a{display:block; color:#cfe6f2; text-decoration:none; font-size:12px; padding:3px 0; border-bottom:1px solid rgba(255,255,255,.06);}
+.footer-col a:hover{color:#fff;}
+.footer-base{margin-top:28px; padding-top:20px; border-top:1px solid rgba(255,255,255,.15); text-align:center;}
+.footer-logo{color:#fff; font-weight:700; letter-spacing:.18em; font-size:16px;}
+.footer-tag{color:var(--teal); font-size:12px; margin-top:4px; font-weight:500;}
+.footer-fine{color:#8fb6cd; font-size:10.5px; margin-top:12px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="hero-eyebrow">Virtual Journeys · Personalised Travel Itinerary</div>
+    <div class="hero-flex">
+      <div>
+        <div class="hero-name">Jon Weissman &amp; Susan <span class='hl'>Lawrenz-Smith</span></div>
+        <div class="hero-dest"><em>A Premium New Zealand Journey · North &amp; South Islands</em></div>
+        <div class="hero-pills">
+          <span class="hero-pill">📅 5 – 20 January 2027</span>
+          <span class="hero-pill">🌏 New Zealand</span>
+          <span class="hero-pill">⭐ 4 – 5 Star</span>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="k">Duration</span><span class="v">16 Days / 15 Nights</span></div>
+        <div class="hero-stat"><span class="k">Travellers</span><span class="v">2 Adults</span></div>
+        <div class="hero-stat"><span class="k">Arrive</span><span class="v">Auckland, New Zealand</span></div>
+        <div class="hero-stat"><span class="k">Depart</span><span class="v">Nelson, New Zealand</span></div>
+        <div class="hero-stat"><span class="k">Travel Style</span><span class="v">Domestic Flight, Self-Drive Rental Cars &amp; Transfers</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="brand-strip">
+    <span class="logo">VIRTUAL JOURNEYS</span>
+    <span class="tag">35+ years of first-hand New Zealand &amp; Australia travel expertise</span>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">Trip Snapshot</div>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="season">
+    <strong>Seasonal Overview – Peak Summer (January):</strong> Peak Summer. Long daylight hours and warm settled weather (18–26°C). Ideal for walking, beaches, wildlife and Fiordland cruising. Pack rain layers for the West Coast and Fiordland, where showers can roll through even in summer.
+  </div>
+  <div class="snap-wrap">
+    <table class="snap-table">
+      <thead>
+        <tr>
+          <th>Dates</th><th>Location</th><th style="text-align:center">Nights</th>
+          <th>Highlight</th><th>Drive / Transfer</th><th style="text-align:center">Time &amp; Distance</th><th>Map</th>
+        </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td class="snap-date">5 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Auckland</span></td>
+        <td class="snap-nights">1<small>night</small></td>
+        <td class="snap-highlight">Arrival · harbour city &amp; Viaduct</td>
+        <td class="snap-drive">Private airport transfer</td>
+        <td class="snap-drive" style="text-align:center">–</td>
+        <td class="snap-map">–</td>
+      </tr>
+      <tr>
+        <td class="snap-date">6–7 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Rotorua</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Geothermal wonders, Māori culture, Waitomo</td>
+        <td class="snap-drive">Self-drive via Waitomo Caves</td>
+        <td class="snap-drive" style="text-align:center">~4.5 hrs / ~350 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Auckland&amp;destination=Rotorua&amp;waypoints=Waitomo+Caves&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">8–9 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Hahei / Coromandel</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Cathedral Cove, golden beaches, sea caves</td>
+        <td class="snap-drive">Self-drive via Tauranga & BOP</td>
+        <td class="snap-drive" style="text-align:center">~4 hrs / ~250 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Rotorua&amp;destination=Hahei&amp;waypoints=Tauranga|Karangahake+Gorge&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">10–11 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Dunedin</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Otago Peninsula wildlife, heritage city</td>
+        <td class="snap-drive">Car drop AKL · ✈ AKL → DUD · car pick-up</td>
+        <td class="snap-drive" style="text-align:center">Drive ~2.8 hrs + flight</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hahei&amp;destination=Auckland+Airport&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">12–13 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Te Anau / Fiordland</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Milford Sound, glowworm caves, fiords</td>
+        <td class="snap-drive">Self-drive Southern Scenic Route</td>
+        <td class="snap-drive" style="text-align:center">~5.5 hrs / ~415 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Dunedin&amp;destination=Te+Anau&amp;waypoints=Invercargill|Riverton&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">14–15 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Wanaka</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Lakes, wineries, Central Otago, walks</td>
+        <td class="snap-drive">Self-drive via Queenstown</td>
+        <td class="snap-drive" style="text-align:center">~3.5 hrs / ~240 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Te+Anau&amp;destination=Wanaka&amp;waypoints=Queenstown&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">16 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Franz Josef</span></td>
+        <td class="snap-nights">1<small>night</small></td>
+        <td class="snap-highlight">Glacier country &amp; West Coast rainforest</td>
+        <td class="snap-drive">Self-drive via Haast Pass</td>
+        <td class="snap-drive" style="text-align:center">~5 hrs / ~285 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Wanaka&amp;destination=Franz+Josef&amp;waypoints=Haast|Knights+Point&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">17 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Punakaiki</span></td>
+        <td class="snap-nights">1<small>night</small></td>
+        <td class="snap-highlight">Pancake Rocks, blowholes, wild coast</td>
+        <td class="snap-drive">Self-drive via Hokitika</td>
+        <td class="snap-drive" style="text-align:center">~3 hrs / ~220 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Franz+Josef&amp;destination=Punakaiki&amp;waypoints=Hokitika&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">18–19 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Nelson / Tasman</span></td>
+        <td class="snap-nights">2<small>nights</small></td>
+        <td class="snap-highlight">Abel Tasman, golden beaches, sunshine</td>
+        <td class="snap-drive">Self-drive via Buller Gorge</td>
+        <td class="snap-drive" style="text-align:center">~4.5 hrs / ~290 km</td>
+        <td class="snap-map"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Punakaiki&amp;destination=Nelson&amp;waypoints=Westport|Murchison&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open</a></td>
+      </tr>
+      <tr>
+        <td class="snap-date">20 Jan</td>
+        <td><span class="snap-flag nz"></span><span class="snap-loc-name">Departure</span></td>
+        <td class="snap-nights">–</td>
+        <td class="snap-highlight">Fly Nelson → Auckland → home</td>
+        <td class="snap-drive">Car drop · ✈ NSN → AKL → home</td>
+        <td class="snap-drive" style="text-align:center">–</td>
+        <td class="snap-map">–</td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title">Day-by-Day Travel Itinerary</div>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="days-wrap">
+<div class="region-divider"><span class="region-pill">🇳🇿 New Zealand – North Island</span></div>
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 1 · Tue 5 Jan 2027 <span class="card-nights">🌙 1 night</span></div>
+        <div class="card-location">Auckland</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge fly">✈ Arrive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      <div class="card-arrival">Arrive Auckland International Airport – private transfer to inner-city hotel</div>
+      <div class="card-intro">Auckland – the City of Sails – is your gentle landing into New Zealand. Strung between two harbours, it blends Polynesian energy, world-class dining and easy waterfront strolls. With one relaxed night here, simply ease into the trip, stretch your legs along the Viaduct, and soak up that first taste of Kiwi summer.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">✈️</span>International Arrival – Auckland (AKL) – Book direct with airline</div><span class="cg-missing">⚠ link to confirm</span></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚖</span>Airport Transfer – Auckland city – Airport Transfers</div><a class="cg-link" href="https://geni.us/AirportTransfers" target="_blank" rel="noopener">geni.us/AirportTransfers</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Aucky Walky – Guided City Walking Tour</div><a class="cg-link" href="https://geni.us/AuckyWalky" target="_blank" rel="noopener">geni.us/AuckyWalky</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Sky Tower – Observation Deck &amp; SkyWalk</div><a class="cg-link" href="https://geni.us/AucklandHopOnCoach" target="_blank" rel="noopener">geni.us/AucklandHopOnCoach</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Auckland War Memorial Museum</div><a class="cg-link" href="https://geni.us/AucklandMuseum" target="_blank" rel="noopener">geni.us/AucklandMuseum</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Auckland Art Gallery Toi o Tāmaki</div><a class="cg-link" href="https://geni.us/AKLArtGallery" target="_blank" rel="noopener">geni.us/AKLArtGallery</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Auckland Whale &amp; Dolphin Safari (Hauraki Gulf)</div><a class="cg-link" href="https://geni.us/AucklandWhaleDolphin" target="_blank" rel="noopener">geni.us/AucklandWhaleDolphin</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Adina Citylife Auckland</span><br>
+  <a class="cg-link" href="https://geni.us/AdinaAuckland" target="_blank" rel="noopener">geni.us/AdinaAuckland</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Novotel Auckland Airport</span><br>
+  <a class="cg-link" href="https://geni.us/NovotelAKLAirport" target="_blank" rel="noopener">geni.us/NovotelAKLAirport</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Park Hyatt Auckland</span><br>
+  <a class="cg-link" href="https://geni.us/ParkHyattAuckland" target="_blank" rel="noopener">geni.us/ParkHyattAuckland</a>
+</div><div class="accom-item all"><span class="accom-name">All Auckland hotels</span><br><a class="cg-link" href="https://geni.us/AucklandHotels" target="_blank" rel="noopener">geni.us/AucklandHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Mt Eden Summit Walk – 45–60 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Auckland Domain &amp; Wintergardens Loop – 1 hr</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Wynyard Quarter &amp; Viaduct Waterfront Walk – 1 hr</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Rangitoto Summit Track (ferry) – 2 hrs return</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Sid at The French Café</div><div class="cg-item-sub">210 Symonds St, Eden Terrace<br><a href="https://www.sidatthefrenchcafe.co.nz" target="_blank" rel="noopener">www.sidatthefrenchcafe.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Hello Beasty</div><div class="cg-item-sub">95–97 Customs St West, CBD<br><a href="https://www.hellobeasty.nz" target="_blank" rel="noopener">www.hellobeasty.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Sky Tower</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Auckland Waterfront &amp; Viaduct</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Waiheke Island Wineries</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Auckland Art Gallery</div><div class="cg-item-sub">Culture</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 2 · Wed 6 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Auckland → Rotorua</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Collect your rental car and head south into the heart of the North Island. Rotorua is New Zealand&#x27;s geothermal and Māori cultural heartland – a place of steaming earth, mirror lakes and living tradition. Break the drive at Waitomo to glide beneath a galaxy of glow-worms before settling into two nights of geysers, forest and hospitality.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Waitomo Glowworm Caves</strong> – The signature mid-drive stop – Ruakuri or Black Labyrinth caves</li><li><strong>Hamilton Gardens</strong> – Optional 30-min stroll through themed garden worlds</li><li><strong>Hobbiton (Matamata)</strong> – Detour for Middle-earth fans – book the film-set tour ahead</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Rental Car Pick-up – Auckland – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Rental Car – alternative options – Discover Cars</div><a class="cg-link" href="https://geni.us/RentalCarOptions" target="_blank" rel="noopener">geni.us/RentalCarOptions</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Waitomo Ruakuri Cave Tour</div><a class="cg-link" href="https://geni.us/RuakuriCaveTour" target="_blank" rel="noopener">geni.us/RuakuriCaveTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Waitomo Black Labyrinth Black-Water Rafting</div><a class="cg-link" href="https://geni.us/BlackLabyrinth" target="_blank" rel="noopener">geni.us/BlackLabyrinth</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Hobbiton Movie Set Tour</div><a class="cg-link" href="https://geni.us/HobbitonTour" target="_blank" rel="noopener">geni.us/HobbitonTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Te Puia – Geothermal Valley &amp; Guided Walk</div><a class="cg-link" href="https://geni.us/TePuiaTour" target="_blank" rel="noopener">geni.us/TePuiaTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wai-O-Tapu Thermal Wonderland</div><a class="cg-link" href="https://geni.us/Waiotapu" target="_blank" rel="noopener">geni.us/Waiotapu</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Mitai Māori Village – Concert &amp; Hangi</div><a class="cg-link" href="https://geni.us/MitaiHangi" target="_blank" rel="noopener">geni.us/MitaiHangi</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Redwoods Treewalk – Whakarewarewa Forest</div><a class="cg-link" href="https://geni.us/RotoruaRedwoods" target="_blank" rel="noopener">geni.us/RotoruaRedwoods</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Aura Accommodation Rotorua</span><br>
+  <a class="cg-link" href="https://geni.us/AuraRotorua" target="_blank" rel="noopener">geni.us/AuraRotorua</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Puna PurePod</span><br>
+  <a class="cg-link" href="https://geni.us/PunaPodRotorua" target="_blank" rel="noopener">geni.us/PunaPodRotorua</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">On the Point Lakeside Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/OnThePointRotorua" target="_blank" rel="noopener">geni.us/OnThePointRotorua</a>
+</div><div class="accom-item all"><span class="accom-name">All Rotorua hotels</span><br><a class="cg-link" href="https://geni.us/RotoruaHotels" target="_blank" rel="noopener">geni.us/RotoruaHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Redwoods Whakarewarewa Forest Loop – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Hamurana Springs Walk – 45–60 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Tikitapu (Blue Lake) Loop – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Rainbow Mountain Crater Walk – 2–3 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Atticus Finch</div><div class="cg-item-sub">1106 Tutanekai St (Eat Streat)<br><a href="https://www.atticusfinch.co.nz" target="_blank" rel="noopener">www.atticusfinch.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Sabroso</div><div class="cg-item-sub">1184 Haupapa St<br><a href="https://www.sabroso.co.nz" target="_blank" rel="noopener">www.sabroso.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Urbano Bistro</div><div class="cg-item-sub">289 Fenton St<br><a href="https://www.urbanobistro.co.nz" target="_blank" rel="noopener">www.urbanobistro.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Te Puia Geothermal Valley &amp; Pohutu Geyser</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Whakarewarewa Living Māori Village</div><div class="cg-item-sub">Culture</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Wai-O-Tapu Thermal Park</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Redwoods Treewalk</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Polynesian / Wai Ariki Hot Springs</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Auckland → Rotorua via Waitomo Caves · ~4.5 hrs / ~350 km &nbsp;|&nbsp; <em>Stops: Waitomo Glowworm Caves · Hamilton Gardens · Hobbiton (Matamata)</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Auckland&amp;destination=Rotorua&amp;waypoints=Waitomo+Caves&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 3 · Thu 7 Jan 2027 </div>
+        <div class="card-location">Rotorua &amp; Lake Taupo</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">A full day to explore the geothermal wonderland at your own pace, with the option to run south to Lake Taupo – Australasia&#x27;s largest lake. Expect bubbling mud, the thunder of Huka Falls, and ancient forest tracks. This is nature at its most theatrical, layered with deep Māori heritage.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Waimangu Volcanic Valley</div><a class="cg-link" href="https://geni.us/WaimanguValley" target="_blank" rel="noopener">geni.us/WaimanguValley</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Canopy Tours – Native Forest Zipline</div><a class="cg-link" href="https://geni.us/RotoruaCanopyTours" target="_blank" rel="noopener">geni.us/RotoruaCanopyTours</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wai Ariki Hot Springs &amp; Spa</div><a class="cg-link" href="https://geni.us/WaiArikiSpa" target="_blank" rel="noopener">geni.us/WaiArikiSpa</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Huka Falls Jet (Taupo)</div><a class="cg-link" href="https://geni.us/HukaFallsJet" target="_blank" rel="noopener">geni.us/HukaFallsJet</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Orakei Korako Geothermal Park</div><a class="cg-link" href="https://geni.us/OrakeiKorako" target="_blank" rel="noopener">geni.us/OrakeiKorako</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Kaituna River White-Water Rafting</div><a class="cg-link" href="https://geni.us/KaitunaRafting" target="_blank" rel="noopener">geni.us/KaitunaRafting</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Huka Falls Walkway (Taupo) – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Craters of the Moon Loop – 45–60 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Whirinaki Forest Walks – 2–4 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Rotopounamu Track – 2 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>The Bistro (Taupo)</div><div class="cg-item-sub">17 Tamamutu St, Taupo<br><a href="https://www.thebistro.nz" target="_blank" rel="noopener">www.thebistro.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Storehouse (Taupo)</div><div class="cg-item-sub">14 Runanga St, Taupo<br><a href="https://www.storehouse.co.nz" target="_blank" rel="noopener">www.storehouse.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Lake Rotorua Cruise</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Huka Falls</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Skyline Rotorua Gondola &amp; Luge</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Māori Cultural Evening &amp; Hangi</div><div class="cg-item-sub">Culture</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 4 · Fri 8 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Rotorua → Hahei / Coromandel</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Today you trade geysers for golden coast, travelling north through the Bay of Plenty and Tauranga to the Coromandel Peninsula. Hahei is a postcard – pohutukawa-fringed bays, sculpted sea caves and the famous Cathedral Cove just around the headland. Two nights here means time to swim, walk and slow right down.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Mount Maunganui</strong> – Coastal lunch stop – climb the Mount or stroll the beach</li><li><strong>Karangahake Gorge</strong> – Historic gold-mining gorge with tunnel &amp; windows walk</li><li><strong>Waihi Beach</strong> – Long surf beach – a classic Kiwi summer pause</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove &amp; Coast Scenic Cruise</div><a class="cg-link" href="https://geni.us/CathedralCoast" target="_blank" rel="noopener">geni.us/CathedralCoast</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove Kayaking</div><a class="cg-link" href="https://geni.us/CathedralCoveKayak" target="_blank" rel="noopener">geni.us/CathedralCoveKayak</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove Snorkel Tour</div><a class="cg-link" href="https://geni.us/CathedralSnorkel" target="_blank" rel="noopener">geni.us/CathedralSnorkel</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove Sailing</div><a class="cg-link" href="https://geni.us/SailCathedral" target="_blank" rel="noopener">geni.us/SailCathedral</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Coromandel Zipline Tour</div><a class="cg-link" href="https://geni.us/CoromandelZipline" target="_blank" rel="noopener">geni.us/CoromandelZipline</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">The Church Accommodation, Hahei</span><br>
+  <a class="cg-link" href="https://geni.us/TheChurchHahei" target="_blank" rel="noopener">geni.us/TheChurchHahei</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">970 Lonely Bay Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/970LonelyBay" target="_blank" rel="noopener">geni.us/970LonelyBay</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Mercury Ridge Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/MercuryRidgeLodge" target="_blank" rel="noopener">geni.us/MercuryRidgeLodge</a>
+</div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Cathedral Cove Walk – 1.5–2 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Hot Water Beach Coastal Walk – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>New Chum Beach Walk – 1–1.5 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Shakespeare Cliff Walk – 1 hr</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Luke&#x27;s Kitchen</div><div class="cg-item-sub">20 Black Jack Rd, Kuaotunu<br><a href="https://www.lukeskitchen.co.nz" target="_blank" rel="noopener">www.lukeskitchen.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Eggsentric Café</div><div class="cg-item-sub">1049 Purangi Rd, Cooks Beach</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Pepper Tree</div><div class="cg-item-sub">31 Kapanga Rd, Coromandel Town<br><a href="https://www.peppertreerestaurant.co.nz" target="_blank" rel="noopener">www.peppertreerestaurant.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Cathedral Cove</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Hot Water Beach</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Hahei Beach</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>New Chums Beach</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Coromandel Coastal Scenic Drive</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Rotorua → Hahei via Tauranga &amp; the Bay of Plenty · ~4 hrs / ~250 km &nbsp;|&nbsp; <em>Stops: Mount Maunganui · Karangahake Gorge · Waihi Beach</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Rotorua&amp;destination=Hahei&amp;waypoints=Tauranga|Karangahake+Gorge&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 5 · Sat 9 Jan 2027 </div>
+        <div class="card-location">Hahei / Coromandel</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">A free day in paradise. Paddle into hidden sea caves, dig your own thermal spa at Hot Water Beach (best two hours either side of low tide), or simply wander the bays. The Coromandel rewards an unhurried pace – this is the day to do less and feel more.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove Kayaking – Sea Cave Tour</div><a class="cg-link" href="https://geni.us/CathedralCoveKayak" target="_blank" rel="noopener">geni.us/CathedralCoveKayak</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove Snorkel Tour</div><a class="cg-link" href="https://geni.us/CathedralSnorkel" target="_blank" rel="noopener">geni.us/CathedralSnorkel</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cathedral Cove &amp; Coast Cruise</div><a class="cg-link" href="https://geni.us/CathedralCoast" target="_blank" rel="noopener">geni.us/CathedralCoast</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Cathedral Cove Walk (early start) – 1.5–2 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Gemstone Bay Snorkel Trail Walk – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Wentworth Falls Track – 1–1.5 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Karangahake Windows Walk – 2 hrs return</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Eggsentric Café</div><div class="cg-item-sub">1049 Purangi Rd, Cooks Beach</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Luke&#x27;s Kitchen</div><div class="cg-item-sub">20 Black Jack Rd, Kuaotunu<br><a href="https://www.lukeskitchen.co.nz" target="_blank" rel="noopener">www.lukeskitchen.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Cathedral Cove Kayaking</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Hot Water Beach</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Driving Creek Railway</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+<div class="region-divider"><span class="region-pill">🇳🇿 New Zealand – South Island</span></div>
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 6 · Sun 10 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Coromandel → Dunedin</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge fly">✈ Fly</span><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      <div class="card-arrival">Drop rental car at Auckland Airport · fly to Dunedin · collect South Island rental car</div>
+      <div class="card-intro">Cross to the deep south today. After returning your North Island car at Auckland Airport, a short flight delivers you to Dunedin – New Zealand&#x27;s Edinburgh of the South. Grand Victorian architecture, a wild peninsula teeming with albatross and penguins, and a buzzing little food scene await over the next two nights.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Auckland Airport (AKL)</strong> – Return North Island rental car here before your flight</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Rental Car Drop-off – Auckland Airport – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">✈️</span>Domestic Flight – Auckland → Dunedin – Air New Zealand / Jetstar (book direct)</div><span class="cg-missing">⚠ link to confirm</span></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Rental Car Pick-up – Dunedin Airport – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Otago Peninsula Wildlife Tour (albatross &amp; penguins)</div><a class="cg-link" href="https://geni.us/DunedinWildlife" target="_blank" rel="noopener">geni.us/DunedinWildlife</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Larnach Castle &amp; City Highlights Tour</div><a class="cg-link" href="https://geni.us/DunedinCityLarnach" target="_blank" rel="noopener">geni.us/DunedinCityLarnach</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Speight&#x27;s Brewery Heritage Tour</div><a class="cg-link" href="https://geni.us/SpeightsBrewery" target="_blank" rel="noopener">geni.us/SpeightsBrewery</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Dunedin Artisan Food Tour (3 hrs)</div><a class="cg-link" href="https://geni.us/ArtisanDunedin" target="_blank" rel="noopener">geni.us/ArtisanDunedin</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Olveston Historic House Tour</div><a class="cg-link" href="https://geni.us/OlvestonHouse" target="_blank" rel="noopener">geni.us/OlvestonHouse</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Dunedin Palms Motel</span><br>
+  <a class="cg-link" href="https://geni.us/DunedinPalmMotel" target="_blank" rel="noopener">geni.us/DunedinPalmMotel</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Distinction Dunedin Hotel</span><br>
+  <a class="cg-link" href="https://geni.us/DistinctionDunedin" target="_blank" rel="noopener">geni.us/DistinctionDunedin</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Camp Estate (Larnach Castle)</span><br>
+  <a class="cg-link" href="https://geni.us/CampEstateDunedin" target="_blank" rel="noopener">geni.us/CampEstateDunedin</a>
+</div><div class="accom-item all"><span class="accom-name">All Dunedin hotels</span><br><a class="cg-link" href="https://geni.us/DunedinPalmMotel" target="_blank" rel="noopener">geni.us/DunedinPalmMotel</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Tunnel Beach Walk – 1 hr return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Sandymount Track (Otago Peninsula) – 2–3 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Victory Beach Walk – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Aramoana Coastal Walk – 1–2 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>No.7 Balmac</div><div class="cg-item-sub">7 Balmacewen Rd<br><a href="https://www.no7balmac.co.nz" target="_blank" rel="noopener">www.no7balmac.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Moiety</div><div class="cg-item-sub">42 Queens Gardens</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Titi</div><div class="cg-item-sub">24 Esplanade, St Clair</div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Otago Peninsula Wildlife (Royal Albatross &amp; Penguins)</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Larnach Castle &amp; Gardens</div><div class="cg-item-sub">Culture</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Dunedin Railway Station</div><div class="cg-item-sub">Culture</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Tunnel Beach</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Baldwin Street (world&#x27;s steepest)</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Hahei → Auckland Airport (car drop) · flight AKL → DUD · Drive ~2.8 hrs + flight &nbsp;|&nbsp; <em>Stops: Auckland Airport (AKL)</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hahei&amp;destination=Auckland+Airport&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 7 · Mon 11 Jan 2027 </div>
+        <div class="card-location">Dunedin &amp; Otago Peninsula</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Dedicate today to the Otago Peninsula – one of the finest mainland wildlife habitats on earth. Watch royal albatross soar at Taiaroa Head, spot rare yellow-eyed penguins and fur seals, then return to the city for heritage, craft beer and great coffee.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Otago Peninsula Wildlife Tour</div><a class="cg-link" href="https://geni.us/DunedinWildlife" target="_blank" rel="noopener">geni.us/DunedinWildlife</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Private Dunedin Day Tour</div><a class="cg-link" href="https://geni.us/PrivateDunedin" target="_blank" rel="noopener">geni.us/PrivateDunedin</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Larnach Castle Self-Guided Visit</div><a class="cg-link" href="https://geni.us/DunedinCityLarnach" target="_blank" rel="noopener">geni.us/DunedinCityLarnach</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Harbour Cone Walk – 2–3 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Tunnel Beach Walk – 1 hr return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Sandymount &amp; Lovers Leap – 2–3 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Moiety</div><div class="cg-item-sub">42 Queens Gardens</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Titi</div><div class="cg-item-sub">24 Esplanade, St Clair</div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Royal Albatross Centre, Taiaroa Head</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Yellow-Eyed Penguin Viewing</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Speight&#x27;s Brewery</div><div class="cg-item-sub">Culture</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 8 · Tue 12 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Dunedin → Te Anau (Fiordland)</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Today is the Southern Scenic Route – a long but glorious drive through Southland via Invercargill and the seaside town of Riverton, ending at tranquil Te Anau on the edge of Fiordland National Park. This is your gateway to Milford and Doubtful Sounds, two of the planet&#x27;s most spectacular wilderness fiords.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>The Catlins (optional detour)</strong> – Nugget Point lighthouse &amp; waterfalls if time allows</li><li><strong>Invercargill</strong> – Lunch stop – Bill Richardson Transport World is a hidden gem</li><li><strong>Riverton</strong> – Historic fishing village on the Southern Scenic Route</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Milford Sound Small-Group Cruise &amp; Walk – Trips &amp; Tramps</div><a class="cg-link" href="https://geni.us/TripsTrampsMilford" target="_blank" rel="noopener">geni.us/TripsTrampsMilford</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Te Anau Glowworm Caves Tour</div><a class="cg-link" href="https://geni.us/TeAnauCaves" target="_blank" rel="noopener">geni.us/TeAnauCaves</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Routeburn / Key Summit Guided Walk</div><a class="cg-link" href="https://geni.us/RouteburnKeyWalk" target="_blank" rel="noopener">geni.us/RouteburnKeyWalk</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Doubtful Sound Wilderness Day Cruise – RealNZ</div><a class="cg-link" href="https://geni.us/DoubtfulDayTour" target="_blank" rel="noopener">geni.us/DoubtfulDayTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Fiordland Historic Cruise</div><a class="cg-link" href="https://geni.us/FiordlandCruise" target="_blank" rel="noopener">geni.us/FiordlandCruise</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Annies on Milford</span><br>
+  <a class="cg-link" href="https://geni.us/AnniesTeAnau" target="_blank" rel="noopener">geni.us/AnniesTeAnau</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Dusky Ridges</span><br>
+  <a class="cg-link" href="https://geni.us/DuskyRidges" target="_blank" rel="noopener">geni.us/DuskyRidges</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Fiordland Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/FiordlandLodge" target="_blank" rel="noopener">geni.us/FiordlandLodge</a>
+</div><div class="accom-item all"><span class="accom-name">All Te Anau (Fiordland) hotels</span><br><a class="cg-link" href="https://geni.us/TeAnauHotels" target="_blank" rel="noopener">geni.us/TeAnauHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Kepler Track – Lakefront Section – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Key Summit Track – 3 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Mirror Lakes Walk – 20 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Gunn Nature Walk – 45 min</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Redcliff Café</div><div class="cg-item-sub">12 Mokonui St, Te Anau<br><a href="https://www.redcliff.co.nz" target="_blank" rel="noopener">www.redcliff.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Sandfly Café</div><div class="cg-item-sub">9 The Lane, Te Anau</div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Milford Sound Cruise</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Kepler Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Mirror Lakes</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Te Anau Glowworm Caves</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Doubtful Sound</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Dunedin → Te Anau via Invercargill &amp; Riverton (Southern Scenic Route). A long scenic day – start early. · ~5.5 hrs / ~415 km &nbsp;|&nbsp; <em>Stops: The Catlins (optional detour) · Invercargill · Riverton</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Dunedin&amp;destination=Te+Anau&amp;waypoints=Invercargill|Riverton&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 9 · Wed 13 Jan 2027 </div>
+        <div class="card-location">Fiordland – Milford Sound</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">The crown jewel of New Zealand. The drive to Milford Sound is half the magic – mirror lakes, alpine valleys and the dramatic Homer Tunnel – before you board a cruise beneath sheer 1,200m cliffs and thundering waterfalls. Rain only makes it more breathtaking. Leave Te Anau early to beat the crowds.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Milford Sound Cruise &amp; Walk – Trips &amp; Tramps</div><a class="cg-link" href="https://geni.us/TripsTrampsMilford" target="_blank" rel="noopener">geni.us/TripsTrampsMilford</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Milford Track Guided Day Walk &amp; Cruise</div><a class="cg-link" href="https://geni.us/TripsTrampsMilfordWalk" target="_blank" rel="noopener">geni.us/TripsTrampsMilfordWalk</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Fiordland Helicopters Scenic Flight</div><a class="cg-link" href="https://geni.us/FiordlandHelicopters" target="_blank" rel="noopener">geni.us/FiordlandHelicopters</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Doubtful Sound Overnight Cruise – RealNZ</div><a class="cg-link" href="https://geni.us/DoubtfulOvernight" target="_blank" rel="noopener">geni.us/DoubtfulOvernight</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>The Chasm Walk – 20 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Marian Track – 3 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Humboldt Falls Track – 30 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Howden Walk – 1 hr</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Redcliff Café</div><div class="cg-item-sub">12 Mokonui St, Te Anau<br><a href="https://www.redcliff.co.nz" target="_blank" rel="noopener">www.redcliff.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Sandfly Café</div><div class="cg-item-sub">9 The Lane, Te Anau</div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Milford Sound Cruise</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Milford Sound Kayaking</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Fiordland Scenic Flights</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 10 · Thu 14 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Te Anau → Wanaka</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">A spectacular drive north, pausing in adventure-capital Queenstown for lunch and a lakeside stroll before crossing into the golden high country of Wanaka. Relaxed, lake-edged and ringed by mountains, Wanaka is the perfect base for two nights of walks, wineries and Central Otago sunshine.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Queenstown</strong> – Lunch stop – lakefront, gondola, or Arrowtown nearby</li><li><strong>Crown Range &amp; Cardrona</strong> – NZ&#x27;s highest sealed road – stop at the lookout &amp; historic Cardrona Hotel</li><li><strong>Arrowtown</strong> – Optional detour – historic gold-mining village</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Water Taxi – Mou Waho Island Cruise</div><a class="cg-link" href="https://geni.us/WanakaMouWaho" target="_blank" rel="noopener">geni.us/WanakaMouWaho</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Wine Tour (Central Otago)</div><a class="cg-link" href="https://geni.us/WanakaWineTour" target="_blank" rel="noopener">geni.us/WanakaWineTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka River Journeys Safari</div><a class="cg-link" href="https://geni.us/WanakaRiverSafari" target="_blank" rel="noopener">geni.us/WanakaRiverSafari</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Puzzling World</div><a class="cg-link" href="https://geni.us/WanakaPuzzle" target="_blank" rel="noopener">geni.us/WanakaPuzzle</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Hot Air Ballooning</div><a class="cg-link" href="https://geni.us/WanakaBallooning" target="_blank" rel="noopener">geni.us/WanakaBallooning</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Queenstown Skyline Gondola (en route)</div><a class="cg-link" href="https://geni.us/QTBiking" target="_blank" rel="noopener">geni.us/QTBiking</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Te Wanaka Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/TeWanakaBB" target="_blank" rel="noopener">geni.us/TeWanakaBB</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Edgewater Resort</span><br>
+  <a class="cg-link" href="https://geni.us/EdgewaterWanaka" target="_blank" rel="noopener">geni.us/EdgewaterWanaka</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Edgewater Resort – Lakeside Suites</span><br>
+  <a class="cg-link" href="https://geni.us/EdgewaterWanaka" target="_blank" rel="noopener">geni.us/EdgewaterWanaka</a>
+</div><div class="accom-item all"><span class="accom-name">All Wanaka hotels</span><br><a class="cg-link" href="https://geni.us/WanakaHotels" target="_blank" rel="noopener">geni.us/WanakaHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Mount Iron Track – 1.5–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Diamond Lake Track – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Roys Peak Track (challenging) – 5–6 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Hayes Loop (Queenstown) – 2–3 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Federal Diner</div><div class="cg-item-sub">47 Helwick St, Wanaka</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Kika</div><div class="cg-item-sub">Wanaka central</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Rata (Queenstown, en route)</div><div class="cg-item-sub">43 Ballarat St, Queenstown<br><a href="https://www.ratadining.co.nz" target="_blank" rel="noopener">www.ratadining.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Roys Peak Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Mou Waho Island Cruise</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Rippon Vineyard</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Wanaka Tree</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Mount Aspiring National Park</div><div class="cg-item-sub">Nature</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Te Anau → Wanaka via Queenstown · ~3.5 hrs / ~240 km &nbsp;|&nbsp; <em>Stops: Queenstown · Crown Range &amp; Cardrona · Arrowtown</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Te+Anau&amp;destination=Wanaka&amp;waypoints=Queenstown&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 11 · Fri 15 Jan 2027 </div>
+        <div class="card-location">Wanaka &amp; Central Otago</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">A full day of golden Central Otago – New Zealand&#x27;s premier Pinot Noir country. Sample cellar doors around Cromwell and Bannockburn, cycle a stretch of the Lake Dunstan Trail, or hike above the lake for those iconic Wanaka views. Wine, fruit, sunshine and big skies.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Wine Tour – Central Otago Cellar Doors</div><a class="cg-link" href="https://geni.us/WanakaWineTour" target="_blank" rel="noopener">geni.us/WanakaWineTour</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Lake Dunstan Cycle Trail (Cromwell)</div><a class="cg-link" href="https://geni.us/DunstanBiking" target="_blank" rel="noopener">geni.us/DunstanBiking</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Water Taxi – Mou Waho</div><a class="cg-link" href="https://geni.us/WanakaMouWaho" target="_blank" rel="noopener">geni.us/WanakaMouWaho</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Wanaka Pack Rafting</div><a class="cg-link" href="https://geni.us/WanakaPackRafting" target="_blank" rel="noopener">geni.us/WanakaPackRafting</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Blue Pools Walk (Makarora) – 30 min return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Rob Roy Glacier Track – 3–4 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Mount Iron Track – 1.5–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Wanaka Lakefront Walk – 1–2 hrs</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Federal Diner</div><div class="cg-item-sub">47 Helwick St, Wanaka</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Kika</div><div class="cg-item-sub">Wanaka central</div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Central Otago Wine (Bannockburn / Lowburn)</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Lake Wanaka Lakefront</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Rob Roy Glacier Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Rippon Vineyard</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 12 · Sat 16 Jan 2027 <span class="card-nights">🌙 1 night</span></div>
+        <div class="card-location">Wanaka → Franz Josef</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">One of the great drives of the world. Climb over the Haast Pass – past the Blue Pools and tumbling waterfalls – then follow the wild, rugged West Coast north to glacier country. Franz Josef is where ancient rainforest meets a river of ice descending almost to sea level. A long but unforgettable scenic day.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Blue Pools, Makarora</strong> – Short walk to glacier-fed turquoise pools – 30 min</li><li><strong>Knights Point Lookout</strong> – Dramatic West Coast clifftop viewpoint</li><li><strong>Bruce Bay &amp; Lake Matheson</strong> – Driftwood beach; Matheson&#x27;s famous mirror reflections near Fox</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Franz Josef Glacier Guided Walk</div><a class="cg-link" href="https://geni.us/FranzGlacierWalk" target="_blank" rel="noopener">geni.us/FranzGlacierWalk</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Franz Josef Heli-Hike</div><a class="cg-link" href="https://geni.us/FranzHeliHiking" target="_blank" rel="noopener">geni.us/FranzHeliHiking</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Franz Josef Wilderness Tours</div><a class="cg-link" href="https://geni.us/FranzWildernessTours" target="_blank" rel="noopener">geni.us/FranzWildernessTours</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Glacier Hot Pools</div><a class="cg-link" href="https://geni.us/FranzHotPools" target="_blank" rel="noopener">geni.us/FranzHotPools</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>West Coast Wildlife Centre / Kiwi House</div><a class="cg-link" href="https://geni.us/KiwiHouseFranz" target="_blank" rel="noopener">geni.us/KiwiHouseFranz</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Rainforest Retreat</span><br>
+  <a class="cg-link" href="https://geni.us/RainforestFranz" target="_blank" rel="noopener">geni.us/RainforestFranz</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Te Waonui Forest Retreat</span><br>
+  <a class="cg-link" href="https://geni.us/TeWaonuiFranz" target="_blank" rel="noopener">geni.us/TeWaonuiFranz</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Te Waonui Forest Retreat</span><br>
+  <a class="cg-link" href="https://geni.us/TeWaonuiFranz" target="_blank" rel="noopener">geni.us/TeWaonuiFranz</a>
+</div><div class="accom-item all"><span class="accom-name">All Franz Josef hotels</span><br><a class="cg-link" href="https://geni.us/FranzJosefHotels" target="_blank" rel="noopener">geni.us/FranzJosefHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Franz Josef Glacier Valley Walk – 1–1.5 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Lake Matheson Walk – 1.5 hrs loop</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Minnehaha Walk – 30 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Tatare Tunnels Walk – 2–3 hrs return</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Alice May Restaurant</div><div class="cg-item-sub">Cnr Cron &amp; Cowan St<br><a href="https://www.alicemay.co.nz" target="_blank" rel="noopener">www.alicemay.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>The Landing Bar &amp; Restaurant</div><div class="cg-item-sub">Franz Josef Village<br><a href="https://www.thelandingbar.co.nz" target="_blank" rel="noopener">www.thelandingbar.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>King Tiger</div><div class="cg-item-sub">Cron St, Franz Josef<br><a href="https://www.kingtiger.co.nz" target="_blank" rel="noopener">www.kingtiger.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Franz Josef Glacier</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Lake Matheson Mirror Reflections</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Helicopter Glacier Landing</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>West Coast Rainforest</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Okarito Lagoon</div><div class="cg-item-sub">Nature</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Wanaka → Franz Josef via Haast Pass. A long, spectacular day – start early and savour the stops. · ~5 hrs / ~285 km &nbsp;|&nbsp; <em>Stops: Blue Pools, Makarora · Knights Point Lookout · Bruce Bay &amp; Lake Matheson</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wanaka&amp;destination=Franz+Josef&amp;waypoints=Haast|Knights+Point&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 13 · Sun 17 Jan 2027 <span class="card-nights">🌙 1 night</span></div>
+        <div class="card-location">Franz Josef → Punakaiki</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Travel up the West Coast to Punakaiki, home of the famous Pancake Rocks and blowholes. Pause in Hokitika – the greenstone town – with its gorge of impossible turquoise and West Coast craft. Tonight, fall asleep to the sound of the Tasman Sea on this raw, beautiful coastline.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Hokitika Gorge</strong> – 15-min detour to vivid turquoise glacial water &amp; swing bridge</li><li><strong>Hokitika town</strong> – Greenstone (pounamu) carving, beach driftwood sign</li><li><strong>West Coast Treetop Walk</strong> – Elevated rainforest canopy walkway near Hokitika</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Hokitika Gorge Walk &amp; Swing Bridge</div><a class="cg-link" href="https://geni.us/HokitikaHotels" target="_blank" rel="noopener">geni.us/HokitikaHotels</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>West Coast Treetop Walk</div><a class="cg-link" href="https://geni.us/TreeTopWalk" target="_blank" rel="noopener">geni.us/TreeTopWalk</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Hokitika Kiwi Bird House</div><a class="cg-link" href="https://geni.us/HokitikaKiwiBirdHouse" target="_blank" rel="noopener">geni.us/HokitikaKiwiBirdHouse</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Underworld Rafting – Charleston Caves</div><a class="cg-link" href="https://geni.us/CharlestonCaves" target="_blank" rel="noopener">geni.us/CharlestonCaves</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Punakaiki Beachfront Motel</span><br>
+  <a class="cg-link" href="https://geni.us/PunaBeachMotel" target="_blank" rel="noopener">geni.us/PunaBeachMotel</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Breakers Boutique B&amp;B</span><br>
+  <a class="cg-link" href="https://geni.us/BreakersWC" target="_blank" rel="noopener">geni.us/BreakersWC</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Breakers Boutique B&amp;B</span><br>
+  <a class="cg-link" href="https://geni.us/BreakersWC" target="_blank" rel="noopener">geni.us/BreakersWC</a>
+</div><div class="accom-item all"><span class="accom-name">All Punakaiki hotels</span><br><a class="cg-link" href="https://geni.us/PunakaikiHotels" target="_blank" rel="noopener">geni.us/PunakaikiHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Pancake Rocks &amp; Blowholes Walk – 20–30 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Truman Track – 30 min return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Pororari River Track – 2–3 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Cape Foulwind Walkway – 2 hrs return</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Pancake Rocks Café</div><div class="cg-item-sub">4300 Coast Rd, Punakaiki</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Punakaiki Tavern</div><div class="cg-item-sub">Owen St, Punakaiki</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Jimmy Cook&#x27;s (Greymouth, en route)</div><div class="cg-item-sub">32 Mawhera Quay, Greymouth<br><a href="https://www.jimmycooks.co.nz/greymouth" target="_blank" rel="noopener">www.jimmycooks.co.nz/greymouth</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Pancake Rocks &amp; Blowholes</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Pororari River Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Punakaiki Coastline</div><div class="cg-item-sub">Scenic</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Truman Track Beach</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Paparoa National Park</div><div class="cg-item-sub">Nature</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Franz Josef → Punakaiki via Hokitika · ~3 hrs / ~220 km &nbsp;|&nbsp; <em>Stops: Hokitika Gorge · Hokitika town · West Coast Treetop Walk</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Franz+Josef&amp;destination=Punakaiki&amp;waypoints=Hokitika&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 14 · Mon 18 Jan 2027 <span class="card-nights">🌙 2 nights</span></div>
+        <div class="card-location">Punakaiki → Nelson / Tasman</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge drive">🚗 Drive</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">Your final drive sweeps inland through the dramatic Buller Gorge to Nelson – New Zealand&#x27;s sunshine capital. Golden beaches, art studios, vineyards and the jewel of Abel Tasman National Park await. Two nights here is the relaxed, golden finale your trip deserves.</div>
+      <div class="drive-sights"><div class="ds-title">Scenic stops along the way</div><ul><li><strong>Cape Foulwind Seal Colony</strong> – Short coastal walk to a fur seal colony near Westport</li><li><strong>Buller Gorge Swingbridge</strong> – NZ&#x27;s longest swingbridge spanning the Buller River</li><li><strong>Murchison</strong> – Riverside town – a good coffee or lunch break</li></ul></div>
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Self-drive – continue in your rental car – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div></div><div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Abel Tasman Sail &amp; Walk Day Trip</div><a class="cg-link" href="https://geni.us/AbelTasmanSailWalk" target="_blank" rel="noopener">geni.us/AbelTasmanSailWalk</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Abel Tasman Sea Shuttle – Cruise &amp; Walk</div><a class="cg-link" href="https://geni.us/AbelTasmanWalkCruise" target="_blank" rel="noopener">geni.us/AbelTasmanWalkCruise</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Abel Tasman Kayaking – Two Gods</div><a class="cg-link" href="https://geni.us/KayakTwoGods" target="_blank" rel="noopener">geni.us/KayakTwoGods</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Great Taste Trail Cycle – Nelson to Mapua</div><a class="cg-link" href="https://geni.us/GreatTasteNelsonMapua" target="_blank" rel="noopener">geni.us/GreatTasteNelsonMapua</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Farewell Spit Eco Tour</div><a class="cg-link" href="https://geni.us/FarewellSpit" target="_blank" rel="noopener">geni.us/FarewellSpit</a></div></div><div class="cg-block"><div class="cg-title nz">Accommodation</div><div class="accom-item">
+  <span class="accom-star">3⭐</span><span class="accom-name">Tasman Village Cottage</span><br>
+  <a class="cg-link" href="https://geni.us/TasmanCottage" target="_blank" rel="noopener">geni.us/TasmanCottage</a>
+</div><div class="accom-item">
+  <span class="accom-star">4⭐</span><span class="accom-name">Kina Beach Cottages</span><br>
+  <a class="cg-link" href="https://geni.us/KinaBeachCottages" target="_blank" rel="noopener">geni.us/KinaBeachCottages</a>
+</div><div class="accom-item">
+  <span class="accom-star">5⭐</span><span class="accom-name">Pihopa Lodge</span><br>
+  <a class="cg-link" href="https://geni.us/PihopaNelson" target="_blank" rel="noopener">geni.us/PihopaNelson</a>
+</div><div class="accom-item all"><span class="accom-name">All Nelson / Tasman hotels</span><br><a class="cg-link" href="https://geni.us/NelsonTasmanHotels" target="_blank" rel="noopener">geni.us/NelsonTasmanHotels</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Abel Tasman Coast Track (Marahau → Anchorage) – 3–4 hrs one way</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Wharariki Beach Walk – 1 hr return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Te Waikoropupu (Pupu) Springs Walk – 30 min</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Cleopatra&#x27;s Pool Walk – 1 hr return</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Hopgood&#x27;s Restaurant</div><div class="cg-item-sub">21 Selwyn Pl, Nelson<br><a href="https://www.hopgoods.co.nz" target="_blank" rel="noopener">www.hopgoods.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Arden</div><div class="cg-item-sub">24 Bridge St, Nelson<br><a href="https://www.arden.nz" target="_blank" rel="noopener">www.arden.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Urban Oyster Bar &amp; Eatery</div><div class="cg-item-sub">278 Hardy St, Nelson<br><a href="https://www.urbaneatery.co.nz" target="_blank" rel="noopener">www.urbaneatery.co.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Abel Tasman Coast Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Abel Tasman Kayaking</div><div class="cg-item-sub">Adventure</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Golden Bay Beaches</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Te Waikoropupu Springs</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Mapua Wharf</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive Punakaiki → Nelson via Buller Gorge · ~4.5 hrs / ~290 km &nbsp;|&nbsp; <em>Stops: Cape Foulwind Seal Colony · Buller Gorge Swingbridge · Murchison</em></div>
+  <a class="map-btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Punakaiki&amp;destination=Nelson&amp;waypoints=Westport|Murchison&amp;travelmode=driving" target="_blank" rel="noopener">🗺 Open in Google Maps</a>
+</div>
+  </div>
+</div>
+
+<div class="day-card">
+  <div class="card-accent nz"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 15 · Tue 19 Jan 2027 </div>
+        <div class="card-location">Nelson / Tasman – Abel Tasman</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge walk">🚶 Explore</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      
+      <div class="card-intro">A full day to savour Abel Tasman National Park – a coastline of golden sand, granite headlands and turquoise water. Cruise in and walk a section of the famous Coast Track, or kayak the sheltered bays. End your South Island journey with sun on your face and saltwater on your skin.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Tours &amp; Activities</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Abel Tasman Sea Shuttle – Cruise &amp; Walk</div><a class="cg-link" href="https://geni.us/AbelTasmanWalkCruise" target="_blank" rel="noopener">geni.us/AbelTasmanWalkCruise</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Abel Tasman Kayaking – R&amp;R Kayaks</div><a class="cg-link" href="https://geni.us/RRKayaks" target="_blank" rel="noopener">geni.us/RRKayaks</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Great Taste Trail Cycle – Nelson to Mapua</div><a class="cg-link" href="https://geni.us/GreatTasteNelsonMapua" target="_blank" rel="noopener">geni.us/GreatTasteNelsonMapua</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🏞</span>Cable Bay Adventure Park</div><a class="cg-link" href="https://geni.us/CableBayAdventures" target="_blank" rel="noopener">geni.us/CableBayAdventures</a></div></div><div class="cg-block"><div class="cg-title nz">Walks Nearby</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Te Pukatea Bay Walk – 1–2 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Torrent Bay Estuary Loop – 2–3 hrs</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Wainui Falls Track – 1.5 hrs return</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚶</span>Mapua Estuary &amp; Wharf Stroll – 1 hr</div></div></div><div class="cg-block"><div class="cg-title nz">Food &amp; Drink</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Hopgood&#x27;s Restaurant</div><div class="cg-item-sub">21 Selwyn Pl, Nelson<br><a href="https://www.hopgoods.co.nz" target="_blank" rel="noopener">www.hopgoods.co.nz</a></div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🍽</span>Arden</div><div class="cg-item-sub">24 Bridge St, Nelson<br><a href="https://www.arden.nz" target="_blank" rel="noopener">www.arden.nz</a></div></div></div><div class="cg-block"><div class="cg-title nz">Local Highlights</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Abel Tasman Coast Track</div><div class="cg-item-sub">Nature</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Nelson Saturday Market / Art Galleries</div><div class="cg-item-sub">Culture</div></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🌟</span>Mapua Wharf Dining</div><div class="cg-item-sub">Scenic</div></div></div>
+      </div>
+    </div>
+    <div class="card-footer"><div class="no-drive">No long driving today – relax and explore at your own pace.</div></div>
+  </div>
+</div>
+<div class="region-divider"><span class="region-pill">🛫 Departure</span></div>
+<div class="day-card">
+  <div class="card-accent transit"></div>
+  <div class="card-body">
+    <div class="card-hdr">
+      <div class="card-hdr-left">
+        <div class="card-dayline">Day 16 · Wed 20 Jan 2027 </div>
+        <div class="card-location">Nelson → Auckland → Home</div>
+      </div>
+      <div class="card-hdr-right"><span class="badge fly">✈ Depart</span><span class="badge flag-nz">🇳🇿 NZ</span></div>
+    </div>
+    <div class="card-inner">
+      <div class="card-arrival">Drop rental car at Nelson Airport · fly Nelson → Auckland · connect to international flight home</div>
+      <div class="card-intro">Your New Zealand journey comes full circle. Return your rental car at Nelson Airport and fly to Auckland to connect with your international flight home, carrying with you the memories of glaciers, fiords, golden coasts and the warmth of Kiwi hospitality. Haere rā – until next time.</div>
+      
+      <div class="card-grid">
+        <div class="cg-block"><div class="cg-title nz">Transport</div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">🚗</span>Rental Car Drop-off – Nelson Airport – GO Rentals</div><a class="cg-link" href="https://geni.us/GORentals" target="_blank" rel="noopener">geni.us/GORentals</a></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">✈️</span>Domestic Flight – Nelson → Auckland – Air New Zealand (book direct)</div><span class="cg-missing">⚠ link to confirm</span></div><div class="cg-item compact"><div class="cg-item-name"><span class="cg-item-icon">✈️</span>International Departure – Auckland (AKL) – Book direct with airline</div><span class="cg-missing">⚠ link to confirm</span></div></div>
+      </div>
+    </div>
+    <div class="card-footer">
+  <div class="card-footer-route">🗺 Self-drive to Nelson Airport (car drop) · flight NSN → AKL · international connection</div>
+</div>
+  </div>
+</div>
+  </div>
+
+
+<div class="section-hdr" style="background:var(--yellow); padding:14px 48px;">
+  <div class="section-hdr-text" style="color:var(--dark-blue); font-weight:700; font-size:13px; letter-spacing:0.08em; text-transform:uppercase;">
+    Additional Helpful Information
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-grid">
+
+    <div class="footer-col">
+      <div class="footer-col-title">Research &amp; Service Options</div>
+      <a href="https://geni.us/RentalCarOptions" target="_blank" rel="noopener">Great Rental Car Options</a>
+      <a href="https://geni.us/CamperOptions" target="_blank" rel="noopener">Camper &amp; Motorhomes</a>
+      <a href="https://geni.us/AucklandHotels" target="_blank" rel="noopener">Hotels, Motels &amp; Apartments</a>
+      <a href="https://geni.us/CottagesHolidayHouses" target="_blank" rel="noopener">Cottages &amp; Holiday Homes</a>
+      <a href="https://geni.us/AirportTransfers" target="_blank" rel="noopener">Airport Transfers</a>
+      <a href="https://geni.us/AuckyWalky" target="_blank" rel="noopener">Tours &amp; Activities</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-col-title">Additional Helpful Travel Information</div>
+      <a href="https://www.xe.com/" target="_blank" rel="noopener">Exchange Rate Converter</a>
+      <a href="https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/about-visa/nzeta" target="_blank" rel="noopener">NZ Visa &amp; ETA Site</a>
+      <a href="https://www.travellerdeclaration.govt.nz/" target="_blank" rel="noopener">NZ Digital Arrival Card</a>
+      <a href="https://www.nzta.govt.nz/driver-licences/new-residents-and-visitors/driving-on-nz-roads/" target="_blank" rel="noopener">NZ Driving Licence Requirements</a>
+      <a href="https://geni.us/WiseCard" target="_blank" rel="noopener">Cost-effective Wise Credit Card</a>
+      <a href="https://www.spark.co.nz/help/mobile/roaming/visiting-nz/" target="_blank" rel="noopener">NZ Mobile Phone Travel Plans</a>
+      <a href="https://www.journeys.nzta.govt.nz/highway-conditions" target="_blank" rel="noopener">NZ Road Closure Information</a>
+      <a href="https://www.metservice.com/" target="_blank" rel="noopener">NZ Weather Forecast</a>
+      <a href="https://geni.us/SailySim" target="_blank" rel="noopener">Mobile Data E-Sim Card</a>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-col-title">YouTube Playlists</div>
+      <a href="https://geni.us/NZTripSetup" target="_blank" rel="noopener">1 – Trip Planning</a>
+      <a href="https://geni.us/NZTravelPlans" target="_blank" rel="noopener">2 – Sample Itineraries</a>
+      <a href="https://geni.us/NZRoadTrips" target="_blank" rel="noopener">3 – Road Trips</a>
+      <a href="https://geni.us/NZVisitPlaces" target="_blank" rel="noopener">4 – Visit Places</a>
+      <a href="https://geni.us/NZMustDo" target="_blank" rel="noopener">5 – Things To Do</a>
+
+      <div class="footer-col-title" style="margin-top:20px;">More Travel Planning?</div>
+      <a href="https://www.youtube.com/@virtualjourneysnz" target="_blank" rel="noopener">▶ Virtual Journeys YouTube Channel</a>
+      <a href="https://geni.us/VJPlanning" target="_blank" rel="noopener">▶ Travel Planning Service</a>
+    </div>
+
+  </div>
+
+  <div class="footer-base">
+    <div class="footer-logo">VIRTUAL JOURNEYS</div>
+    <div class="footer-tag">Your New Zealand &amp; Australia Travel Specialists</div>
+    <div class="footer-fine">&copy; 2027 Virtual Journeys NZ · Personalised Self-Book Travel Itinerary · Prepared for Jon Weissman &amp; Susan Lawrenz-Smith</div>
+  </div>
+</div>
+
+
+</div>
+</body>
+</html>
